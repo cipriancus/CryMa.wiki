@@ -1,0 +1,3 @@
+Project requirements : 
+
+Starting with Top 100 Cryptocurrency Historical Data, Cryptocurrency Historical Prices, Description Of A CryptoCurrency and Ontology for Crypto Currencies, develop a modular system capable to express and manage the knowledge about existing cryptocurrencies and their (meta-)data. Each functionality will be implemented by a (micro-)service and all queries will be performed via a SPARQL endpoint. Exposed information will be available in multiple formats (at least, HTML + RDFa and JSON-LD). Also, multiple visualizations will be provided.
